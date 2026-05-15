@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pycache
+.env
+.venv/
+venv/
+
+# Streamlit
+.streamlit/
+
+# Claude settings
+.claude/
+
+# Data files (upload your own CSV)
+*.csv
+*.xlsx
+*.xls
+
+# OS
+.DS_Store
+Thumbs.db
